@@ -16,9 +16,15 @@ Since January 2026 at Linq: 1,200+ merged pull requests across 38 repos. Some of
 - **Device management.** A self-hosted Apple MDM with zero-touch enrollment.
 - **Incident response.** incident.io as code, paging bots, and status-page tooling.
 
-## In public: server performance challenges
+## Open source
 
-Everyone implements the same small API, and the maintainer load-tests every entry on the same hardware. I've entered 23 times in 14 languages.
+- **[grafana-alert-lint](https://github.com/unorig-username/grafana-alert-lint)** lints Grafana-managed alert rules (Terraform, provisioning YAML, API JSON) for the mistakes that page people at 3am: ratio alerts with no traffic guard, no-data states that page on a broken scrape, rate windows too short for the scrape interval, rules that route nowhere. Ten checks, SARIF and GitHub annotations, and a GitHub Action.
+- **[slo-burn-rate](https://github.com/unorig-username/slo-burn-rate)**, live at **[slo.coreyjones.dev](https://slo.coreyjones.dev)**, turns an SLO into multiwindow, multi-burn-rate alerts: the error budget, how fast each alert fires, and rules for Prometheus, Grafana, and Terraform. It runs in your browser, and its output passes promtool, `terraform validate`, and grafana-alert-lint.
+- **[server-challenges](https://github.com/unorig-username/server-challenges)** collects all 23 of my server challenge entries, with results and what mattered for performance.
+
+## Server performance challenges
+
+Everyone implements the same small API, and the maintainer load-tests every entry on the same hardware. I've entered 23 times in 14 languages. The code and the lessons are in [server-challenges](https://github.com/unorig-username/server-challenges).
 
 | Challenge | My best entry | Result |
 | --- | --- | --- |
