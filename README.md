@@ -19,6 +19,7 @@ Since January 2026 at Linq: 1,200+ merged pull requests across 38 repos. Some of
 ## Open source
 
 - **[grafana-alert-lint](https://github.com/unorig-username/grafana-alert-lint)** lints Grafana-managed alert rules (Terraform, provisioning YAML, API JSON) for the mistakes that page people at 3am: ratio alerts with no traffic guard, no-data states that page on a broken scrape, rate windows too short for the scrape interval, rules that route nowhere. Ten checks, SARIF and GitHub annotations, and a GitHub Action.
+- **[grafana-pr-preview](https://github.com/unorig-username/grafana-pr-preview)** previews a pull request's Grafana dashboards and alert rules in a real Grafana, in a folder of their own, and comments with links. The preview is removed on merge, close, or inactivity, and preview alerts reach only a preview contact point, never the on-call pager.
 - **[slo-burn-rate](https://github.com/unorig-username/slo-burn-rate)**, live at **[slo.coreyjones.dev](https://slo.coreyjones.dev)**, turns an SLO into multiwindow, multi-burn-rate alerts: the error budget, how fast each alert fires, and rules for Prometheus, Grafana, and Terraform. It runs in your browser, and its output passes promtool, `terraform validate`, and grafana-alert-lint.
 - **[server-challenges](https://github.com/unorig-username/server-challenges)** collects all 23 of my server challenge entries, with results and what mattered for performance.
 
